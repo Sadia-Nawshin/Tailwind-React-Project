@@ -37,10 +37,11 @@ const NavBar = () => {
             <div className="flex items-center gap-2" onClick=
             {() => setIsOpen(!isOpen)}>{isOpen ? <X className="md:hidden"></X> : <Menu className="md:hidden"></Menu>}
 
-            <ul className="md:hidden">
+            <ul className={`md:hidden absolute bg-amber-600 left-10 p-4 duration-500 ${isOpen ? 'top-4' : '-top-40'}`}>
                 {links}
             </ul>   
-            <span>My NavBar</span>
+
+            <span className="ml-4">My NavBar</span>
             </div>
             
             {/* <ul className="flex gap-4">

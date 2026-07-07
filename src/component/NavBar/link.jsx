@@ -2,9 +2,9 @@ import React from 'react';
 
 const link = ({route}) => {
     return (
-        <div>
+        <li className="hover:text-black px-4 mr-10">
             <a href={route.path}>{route.name}</a>
-        </div>
+        </li>
     );
 };
 

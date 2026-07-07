@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "plan_name": "Starter",
+    "price": 999,
+    "duration": "month",
+    "badge": null,
+    "description": "Perfect for beginners just starting their fitness journey",
+    "features": [
+      "Access to gym floor",
+      "Basic cardio equipment",
+      "Locker room access",
+      "2 group classes per month",
+      "Fitness assessment",
+      "Mobile app access"
+    ],
+    "not_included": [
+      "Personal trainer",
+      "Sauna & steam room",
+      "Nutrition consultation",
+      "Guest passes"
+    ]
+  },
+  {
+    "id": 2,
+    "plan_name": "Pro",
+    "price": 1999,
+    "duration": "month",
+    "badge": "Most Popular",
+    "description": "Ideal for fitness enthusiasts who want the full experience",
+    "features": [
+      "Full gym access 24/7",
+      "All cardio & weight equipment",
+      "Locker room & towel service",
+      "Unlimited group classes",
+      "2 personal trainer sessions/month",
+      "Sauna & steam room",
+      "Nutrition consultation",
+      "Mobile app access",
+      "1 guest pass/month"
+    ],
+    "not_included": [
+      "Dedicated personal trainer",
+      "Unlimited guest passes"
+    ]
+  },
+  {
+    "id": 3,
+    "plan_name": "Elite",
+    "price": 3499,
+    "duration": "month",
+    "badge": "Best Value",
+    "description": "The ultimate package for serious athletes and professionals",
+    "features": [
+      "Full gym access 24/7",
+      "All cardio & weight equipment",
+      "Locker room & towel service",
+      "Unlimited group classes",
+      "8 personal trainer sessions/month",
+      "Sauna & steam room",
+      "Monthly nutrition consultation",
+      "Mobile app access",
+      "Unlimited guest passes",
+      "Priority class booking",
+      "Dedicated locker",
+      "Protein shake after every session"
+    ],
+    "not_included": []
+  }
+]
