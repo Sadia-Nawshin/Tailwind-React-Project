@@ -25,6 +25,7 @@
     "id": 2,
     "plan_name": "Pro",
     "price": 1999,
+    "popular": true,
     "duration": "month",
     "badge": "Most Popular",
     "description": "Ideal for fitness enthusiasts who want the full experience",

@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "student": {
+      "name": "Sadia Nawshin",
+      "age": 16,
+      "gender": "Female",
+      "avatar": "https://i.pravatar.cc/150?img=1"
+    },
+    "contact": {
+      "email": "sadia@school.com",
+      "phone": "01711-000001",
+      "address": {
+        "city": "Dhaka",
+        "area": "Dhanmondi"
+      }
+    },
+    "marks": {
+      "math": 85,
+      "english": 78,
+      "science": 90,
+      "history": 72
+    },
+    "result": {
+      "total": 325,
+      "average": 81.25,
+      "grade": "A",
+      "passed": true
+    },
+    "attendance": {
+      "present": 88,
+      "absent": 12,
+      "percentage": 88
+    }
+  },
+  {
+    "id": 2,
+    "student": {
+      "name": "Rafiul Islam",
+      "age": 17,
+      "gender": "Male",
+      "avatar": "https://i.pravatar.cc/150?img=2"
+    },
+    "contact": {
+      "email": "rafiul@school.com",
+      "phone": "01711-000002",
+      "address": {
+        "city": "Chittagong",
+        "area": "Agrabad"
+      }
+    },
+    "marks": {
+      "math": 92,
+      "english": 88,
+      "science": 95,
+      "history": 80
+    },
+    "result": {
+      "total": 355,
+      "average": 88.75,
+      "grade": "A+",
+      "passed": true
+    },
+    "attendance": {
+      "present": 95,
+      "absent": 5,
+      "percentage": 95
+    }
+  },
+  {
+    "id": 3,
+    "student": {
+      "name": "Nusrat Jahan",
+      "age": 16,
+      "gender": "Female",
+      "avatar": "https://i.pravatar.cc/150?img=3"
+    },
+    "contact": {
+      "email": "nusrat@school.com",
+      "phone": "01711-000003",
+      "address": {
+        "city": "Sylhet",
+        "area": "Zindabazar"
+      }
+    },
+    "marks": {
+      "math": 70,
+      "english": 65,
+      "science": 75,
+      "history": 68
+    },
+    "result": {
+      "total": 278,
+      "average": 69.5,
+      "grade": "B",
+      "passed": true
+    },
+    "attendance": {
+      "present": 80,
+      "absent": 20,
+      "percentage": 80
+    }
+  },
+  {
+    "id": 4,
+    "student": {
+      "name": "Tanvir Ahmed",
+      "age": 17,
+      "gender": "Male",
+      "avatar": "https://i.pravatar.cc/150?img=4"
+    },
+    "contact": {
+      "email": "tanvir@school.com",
+      "phone": "01711-000004",
+      "address": {
+        "city": "Rajshahi",
+        "area": "Shaheb Bazar"
+      }
+    },
+    "marks": {
+      "math": 55,
+      "english": 60,
+      "science": 58,
+      "history": 62
+    },
+    "result": {
+      "total": 235,
+      "average": 58.75,
+      "grade": "C",
+      "passed": true
+    },
+    "attendance": {
+      "present": 70,
+      "absent": 30,
+      "percentage": 70
+    }
+  },
+  {
+    "id": 5,
+    "student": {
+      "name": "Fahmida Akter",
+      "age": 15,
+      "gender": "Female",
+      "avatar": "https://i.pravatar.cc/150?img=5"
+    },
+    "contact": {
+      "email": "fahmida@school.com",
+      "phone": "01711-000005",
+      "address": {
+        "city": "Dhaka",
+        "area": "Gulshan"
+      }
+    },
+    "marks": {
+      "math": 98,
+      "english": 95,
+      "science": 97,
+      "history": 93
+    },
+    "result": {
+      "total": 383,
+      "average": 95.75,
+      "grade": "A+",
+      "passed": true
+    },
+    "attendance": {
+      "present": 99,
+      "absent": 1,
+      "percentage": 99
+    }
+  },
+  {
+    "id": 6,
+    "student": {
+      "name": "Mahmudul Hasan",
+      "age": 17,
+      "gender": "Male",
+      "avatar": "https://i.pravatar.cc/150?img=6"
+    },
+    "contact": {
+      "email": "mahmudul@school.com",
+      "phone": "01711-000006",
+      "address": {
+        "city": "Khulna",
+        "area": "Sonadanga"
+      }
+    },
+    "marks": {
+      "math": 45,
+      "english": 50,
+      "science": 48,
+      "history": 55
+    },
+    "result": {
+      "total": 198,
+      "average": 49.5,
+      "grade": "D",
+      "passed": false
+    },
+    "attendance": {
+      "present": 60,
+      "absent": 40,
+      "percentage": 60
+    }
+  },
+  {
+    "id": 7,
+    "student": {
+      "name": "Sumaiya Khanam",
+      "age": 16,
+      "gender": "Female",
+      "avatar": "https://i.pravatar.cc/150?img=7"
+    },
+    "contact": {
+      "email": "sumaiya@school.com",
+      "phone": "01711-000007",
+      "address": {
+        "city": "Dhaka",
+        "area": "Mirpur"
+      }
+    },
+    "marks": {
+      "math": 78,
+      "english": 82,
+      "science": 80,
+      "history": 76
+    },
+    "result": {
+      "total": 316,
+      "average": 79,
+      "grade": "A",
+      "passed": true
+    },
+    "attendance": {
+      "present": 85,
+      "absent": 15,
+      "percentage": 85
+    }
+  },
+  {
+    "id": 8,
+    "student": {
+      "name": "Ariful Hoque",
+      "age": 18,
+      "gender": "Male",
+      "avatar": "https://i.pravatar.cc/150?img=8"
+    },
+    "contact": {
+      "email": "ariful@school.com",
+      "phone": "01711-000008",
+      "address": {
+        "city": "Barisal",
+        "area": "Natullabad"
+      }
+    },
+    "marks": {
+      "math": 63,
+      "english": 70,
+      "science": 65,
+      "history": 60
+    },
+    "result": {
+      "total": 258,
+      "average": 64.5,
+      "grade": "B",
+      "passed": true
+    },
+    "attendance": {
+      "present": 75,
+      "absent": 25,
+      "percentage": 75
+    }
+  },
+  {
+    "id": 9,
+    "student": {
+      "name": "Tasnim Sultana",
+      "age": 16,
+      "gender": "Female",
+      "avatar": "https://i.pravatar.cc/150?img=9"
+    },
+    "contact": {
+      "email": "tasnim@school.com",
+      "phone": "01711-000009",
+      "address": {
+        "city": "Dhaka",
+        "area": "Uttara"
+      }
+    },
+    "marks": {
+      "math": 88,
+      "english": 91,
+      "science": 86,
+      "history": 84
+    },
+    "result": {
+      "total": 349,
+      "average": 87.25,
+      "grade": "A+",
+      "passed": true
+    },
+    "attendance": {
+      "present": 92,
+      "absent": 8,
+      "percentage": 92
+    }
+  },
+  {
+    "id": 10,
+    "student": {
+      "name": "Imran Hossain",
+      "age": 17,
+      "gender": "Male",
+      "avatar": "https://i.pravatar.cc/150?img=10"
+    },
+    "contact": {
+      "email": "imran@school.com",
+      "phone": "01711-000010",
+      "address": {
+        "city": "Comilla",
+        "area": "Kandirpar"
+      }
+    },
+    "marks": {
+      "math": 33,
+      "english": 40,
+      "science": 38,
+      "history": 42
+    },
+    "result": {
+      "total": 153,
+      "average": 38.25,
+      "grade": "F",
+      "passed": false
+    },
+    "attendance": {
+      "present": 50,
+      "absent": 50,
+      "percentage": 50
+    }
+  }
+]
